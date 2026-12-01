@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning",
-      "summary": "Videos reveal how the world changes, but rarely the actions that cause those changes. Latent action learning recovers such supervision from visual transitions, yet often learns the underlying dynamics...",
-      "fetched": "2026-11-22T05:16:20.212586"
-    },
-    {
-      "title": "SoK: Assessing the Evolution of LLM Capability in Software Vulnerability Research",
-      "summary": "LLM-based agents are becoming increasingly capable at discovering, validating and patching vulnerabilities in real software, and vendors and researchers report that this is already changing how vulner...",
-      "fetched": "2026-11-22T05:16:20.212587"
-    },
-    {
-      "title": "Optimal Linear Regression Without a Variance",
-      "summary": "We study high-probability linear regression in the infinite variance regime, wherecthe regression noise has only a finite conditional $\u03b1$-moment $\u03bd$ for some unknown $\u03b1\\in(1,2)$, and the covariates ma...",
-      "fetched": "2026-11-23T05:54:59.651456"
-    },
-    {
       "title": "Non-penetrating World Models",
       "summary": "We study a new problem of preventing object penetration in interactive video world models. To understand how existing models handle this, we introduce NoPeBench, a benchmark that evaluates how world m...",
       "fetched": "2026-11-23T05:54:59.651467"
@@ -99,7 +84,22 @@
       "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
       "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare unde...",
       "fetched": "2026-11-29T05:46:49.931910"
+    },
+    {
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ...",
+      "fetched": "2026-12-01T14:27:46.962831"
+    },
+    {
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. W...",
+      "fetched": "2026-12-01T14:27:46.962844"
+    },
+    {
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive....",
+      "fetched": "2026-12-01T14:27:46.962846"
     }
   ],
-  "last_sync": "2026-11-30T06:23:27.680777"
+  "last_sync": "2026-12-01T14:27:46.981605"
 }
