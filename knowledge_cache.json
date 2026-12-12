@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "WASD: Writing Agents Steer Dreams",
-      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution st...",
-      "fetched": "2026-12-02T20:15:05.656093"
-    },
-    {
-      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large...",
-      "fetched": "2026-12-02T20:15:05.656095"
-    },
-    {
-      "title": "Grounded Policy Learning for Computer Use Agents",
-      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak...",
-      "fetched": "2026-12-03T23:54:27.327381"
-    },
-    {
       "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
       "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipsch...",
       "fetched": "2026-12-03T23:54:27.327390"
@@ -99,7 +84,22 @@
       "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
       "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL...",
       "fetched": "2026-12-09T09:50:35.825657"
+    },
+    {
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul...",
+      "fetched": "2026-12-12T13:46:42.389269"
+    },
+    {
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events...",
+      "fetched": "2026-12-12T13:46:42.389280"
+    },
+    {
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ...",
+      "fetched": "2026-12-12T13:46:42.389281"
     }
   ],
-  "last_sync": "2026-12-11T13:48:53.733142"
+  "last_sync": "2026-12-12T13:46:42.429246"
 }
