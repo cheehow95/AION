@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-      "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipsch...",
-      "fetched": "2026-12-03T23:54:27.327390"
-    },
-    {
-      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-      "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditi...",
-      "fetched": "2026-12-03T23:54:27.327392"
-    },
-    {
-      "title": "Agentic Geometric Perception",
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
-      "fetched": "2026-12-04T13:03:22.438528"
-    },
-    {
       "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
       "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
       "fetched": "2026-12-04T13:03:22.438545"
@@ -99,7 +84,22 @@
       "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
       "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ...",
       "fetched": "2026-12-12T13:46:42.389281"
+    },
+    {
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-act...",
+      "fetched": "2026-12-15T18:27:55.695105"
+    },
+    {
+      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-an...",
+      "fetched": "2026-12-15T18:27:55.695114"
+    },
+    {
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolvi...",
+      "fetched": "2026-12-15T18:27:55.695116"
     }
   ],
-  "last_sync": "2026-12-14T12:36:23.542954"
+  "last_sync": "2026-12-15T18:27:55.766558"
 }
