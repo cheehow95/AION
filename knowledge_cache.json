@@ -3,21 +3,6 @@
     {
       "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
       "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
-      "fetched": "2026-12-04T13:03:22.438545"
-    },
-    {
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi...",
-      "fetched": "2026-12-04T13:03:22.438549"
-    },
-    {
-      "title": "Agentic Geometric Perception",
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
-      "fetched": "2026-12-05T06:11:25.757135"
-    },
-    {
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
       "fetched": "2026-12-05T06:11:25.757151"
     },
     {
@@ -99,7 +84,22 @@
       "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
       "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolvi...",
       "fetched": "2026-12-15T18:27:55.695116"
+    },
+    {
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i...",
+      "fetched": "2026-12-16T11:04:58.439846"
+    },
+    {
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot...",
+      "fetched": "2026-12-16T11:04:58.439859"
+    },
+    {
+      "title": "The Case for Machine Cognition",
+      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the...",
+      "fetched": "2026-12-16T11:04:58.439860"
     }
   ],
-  "last_sync": "2026-12-15T18:27:55.766558"
+  "last_sync": "2026-12-16T11:04:58.489135"
 }
