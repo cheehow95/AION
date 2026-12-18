@@ -1,17 +1,17 @@
 # AION Development Roadmap
 
-Generated: 2026-12-17 04:45
+Generated: 2026-12-18 04:02
 
 ## 🔴 High Priority
 - [ ] Add Language Server Protocol (LSP) for IDE integration
 - [ ] Implement async streaming for LLM responses
 
 ## 🟡 Medium Priority
-- [ ] Add tests for src/interpreter/interpreter.py
-- [ ] Add tests for src/parser/ast_nodes.py
-- [ ] Add tests for src/transpiler/codegen.py
-- [ ] Add tests for src/evolution/benchmark_discovery.py
-- [ ] Add tests for src/evolution/architecture_search.py
+- [ ] Add tests for src/embodied/actuators.py
+- [ ] Add tests for src/embodied/ros2_bridge.py
+- [ ] Add tests for src/embodied/simulation.py
+- [ ] Add tests for src/embodied/sensors.py
+- [ ] Add tests for src/learning/forum_miner.py
 - [ ] Add agent-to-agent message passing protocol
 - [ ] Implement persistent vector store with ChromaDB
 - [ ] Cache parsed ASTs for faster repeated execution
@@ -22,7 +22,7 @@ Generated: 2026-12-17 04:45
 
 ## 📊 Current Stats
 - Total Files: 267
-- Total Lines: 87291
+- Total Lines: 87295
 - Python Files: 238
 - AION Examples: 17
 - Test Files: 23

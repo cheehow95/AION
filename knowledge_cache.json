@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor...",
-      "fetched": "2026-12-07T06:25:26.664928"
-    },
-    {
-      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce...",
-      "fetched": "2026-12-07T06:25:26.664929"
-    },
-    {
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ...",
-      "fetched": "2026-12-08T09:56:22.216901"
-    },
-    {
       "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
       "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met...",
       "fetched": "2026-12-08T09:56:22.216910"
@@ -99,7 +84,22 @@
       "title": "LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models",
       "summary": "Direct decision models based on candidate matching operate over explicit answer options in the input. Information extraction under dynamic schemas poses a different problem: the model must determine w...",
       "fetched": "2026-12-17T04:45:35.140441"
+    },
+    {
+      "title": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
+      "summary": "Multi-teacher on-policy distillation (MOPD) consolidates the capabilities of multiple domain experts to build a single model that can perform tasks across these domains. However, existing MOPD methods...",
+      "fetched": "2026-12-18T04:02:38.460939"
+    },
+    {
+      "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+      "summary": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing sho...",
+      "fetched": "2026-12-18T04:02:38.460946"
+    },
+    {
+      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+      "summary": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that wh...",
+      "fetched": "2026-12-18T04:02:38.460948"
     }
   ],
-  "last_sync": "2026-12-17T04:45:35.208649"
+  "last_sync": "2026-12-18T04:02:38.517173"
 }
