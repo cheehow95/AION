@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met...",
-      "fetched": "2026-12-08T09:56:22.216910"
-    },
-    {
-      "title": "Action Decision Models for Computer Use",
-      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a...",
-      "fetched": "2026-12-08T09:56:22.216912"
-    },
-    {
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ...",
-      "fetched": "2026-12-09T09:50:35.825639"
-    },
-    {
       "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
       "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3...",
       "fetched": "2026-12-09T09:50:35.825655"
@@ -99,7 +84,22 @@
       "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
       "summary": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that wh...",
       "fetched": "2026-12-18T04:02:38.460948"
+    },
+    {
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ...",
+      "fetched": "2026-12-19T03:58:03.115271"
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
+      "fetched": "2026-12-19T03:58:03.115280"
+    },
+    {
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho...",
+      "fetched": "2026-12-19T03:58:03.115281"
     }
   ],
-  "last_sync": "2026-12-18T04:02:38.517173"
+  "last_sync": "2026-12-19T03:58:03.219900"
 }
