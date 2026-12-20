@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3...",
-      "fetched": "2026-12-09T09:50:35.825655"
-    },
-    {
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL...",
-      "fetched": "2026-12-09T09:50:35.825657"
-    },
-    {
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul...",
-      "fetched": "2026-12-12T13:46:42.389269"
-    },
-    {
       "title": "Agentic Video Motion Editing with Point Tracks",
       "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events...",
       "fetched": "2026-12-12T13:46:42.389280"
@@ -99,7 +84,22 @@
       "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
       "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho...",
       "fetched": "2026-12-19T03:58:03.115281"
+    },
+    {
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ...",
+      "fetched": "2026-12-20T03:46:40.959320"
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
+      "fetched": "2026-12-20T03:46:40.959332"
+    },
+    {
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho...",
+      "fetched": "2026-12-20T03:46:40.959334"
     }
   ],
-  "last_sync": "2026-12-19T03:58:03.219900"
+  "last_sync": "2026-12-20T03:46:41.000990"
 }
