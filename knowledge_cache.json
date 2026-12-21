@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events...",
-      "fetched": "2026-12-12T13:46:42.389280"
-    },
-    {
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ...",
-      "fetched": "2026-12-12T13:46:42.389281"
-    },
-    {
-      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-      "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-act...",
-      "fetched": "2026-12-15T18:27:55.695105"
-    },
-    {
       "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
       "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-an...",
       "fetched": "2026-12-15T18:27:55.695114"
@@ -99,7 +84,22 @@
       "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
       "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho...",
       "fetched": "2026-12-20T03:46:40.959334"
+    },
+    {
+      "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
+      "summary": "Allusion recognition, a task demanding contextual activation of cultural knowledge, serves as a critical test of LLMs' ability to deploy stored information in open-ended, figurative settings. We intro...",
+      "fetched": "2026-12-21T04:06:13.511599"
+    },
+    {
+      "title": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
+      "summary": "A product image often forms a shopper's first impression, and a defective one turns the shopper away, so e-commerce platforms check each image against fine-grained visual rules before displaying it. T...",
+      "fetched": "2026-12-21T04:06:13.511611"
+    },
+    {
+      "title": "The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists",
+      "summary": "A newsroom that puts a language model behind a writing tool needs to know how often that model's stories can be published without correction, how long an editor waits for them and what they cost. Gene...",
+      "fetched": "2026-12-21T04:06:13.511612"
     }
   ],
-  "last_sync": "2026-12-20T03:46:41.000990"
+  "last_sync": "2026-12-21T04:06:13.580349"
 }
