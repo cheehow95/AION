@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
-      "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-an...",
-      "fetched": "2026-12-15T18:27:55.695114"
-    },
-    {
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolvi...",
-      "fetched": "2026-12-15T18:27:55.695116"
-    },
-    {
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i...",
-      "fetched": "2026-12-16T11:04:58.439846"
-    },
-    {
       "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
       "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot...",
       "fetched": "2026-12-16T11:04:58.439859"
@@ -99,7 +84,22 @@
       "title": "The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists",
       "summary": "A newsroom that puts a language model behind a writing tool needs to know how often that model's stories can be published without correction, how long an editor waits for them and what they cost. Gene...",
       "fetched": "2026-12-21T04:06:13.511612"
+    },
+    {
+      "title": "Insuring Agentic AI: Delegated Authority, Commercial Liability and Residual Financial Risk",
+      "summary": "A manufacturer whose purchasing agent exceeds its authority may have to pay the supplier in full. Even if the parties agree that the software malfunctioned, what loss has the manufacturer suffered, an...",
+      "fetched": "2026-12-22T05:40:39.512018"
+    },
+    {
+      "title": "IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections",
+      "summary": "Learning traffic signal control from logged decisions often requires researchers to use the observations and rewards chosen during data collection. We introduce IZ-TSP100, an offline dataset that lets...",
+      "fetched": "2026-12-22T05:40:39.512024"
+    },
+    {
+      "title": "Embodied Hygiene Inspection: Zero-Shot Mobile Swabbing in Poultry Processing Facilities with Vision-Language Foundation Models",
+      "summary": "Environmental swabbing verifies sanitation in poultry processing plants, yet technicians still choose swab sites and collect samples by hand. We present a mobile swabbing robot that maps a pilot-scale...",
+      "fetched": "2026-12-22T05:40:39.512025"
     }
   ],
-  "last_sync": "2026-12-21T04:06:13.580349"
+  "last_sync": "2026-12-22T05:40:39.632510"
 }
