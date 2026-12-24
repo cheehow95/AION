@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
-      "summary": "Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run, and variation pertur...",
-      "fetched": "2026-12-17T04:45:35.140438"
-    },
-    {
-      "title": "LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models",
-      "summary": "Direct decision models based on candidate matching operate over explicit answer options in the input. Information extraction under dynamic schemas poses a different problem: the model must determine w...",
-      "fetched": "2026-12-17T04:45:35.140441"
-    },
-    {
-      "title": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
-      "summary": "Multi-teacher on-policy distillation (MOPD) consolidates the capabilities of multiple domain experts to build a single model that can perform tasks across these domains. However, existing MOPD methods...",
-      "fetched": "2026-12-18T04:02:38.460939"
-    },
-    {
       "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
       "summary": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing sho...",
       "fetched": "2026-12-18T04:02:38.460946"
@@ -99,7 +84,22 @@
       "title": "Hybrid AI Platform for Automated Grading of Handwritten Mathematical Solutions",
       "summary": "Automated grading of handwritten mathematical solutions remains a challenging task due to the complexity of recognizing and evaluating unstructured responses. This paper presents the development and v...",
       "fetched": "2026-12-23T04:53:55.858221"
+    },
+    {
+      "title": "FPDou: Mastering DouDizhu with Fictitious Play",
+      "summary": "DouDizhu is a challenging three-player imperfect-information game involving competition and cooperation. While existing reinforcement learning (RL) methods have achieved strong performance, they typic...",
+      "fetched": "2026-12-24T04:58:56.136567"
+    },
+    {
+      "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
+      "summary": "Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the group...",
+      "fetched": "2026-12-24T04:58:56.136581"
+    },
+    {
+      "title": "Where to Place a Rank-One Update in a Frozen Looped Language Model",
+      "summary": "Where should a trainable update act in a frozen language model that runs the same block twice? We fit separate rank-one maps between the two loops of Ouro-1.4B and just before readout. Each map has 4,...",
+      "fetched": "2026-12-24T04:58:56.136583"
     }
   ],
-  "last_sync": "2026-12-23T04:53:55.902574"
+  "last_sync": "2026-12-24T04:58:56.203607"
 }
