@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
-      "summary": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing sho...",
-      "fetched": "2026-12-18T04:02:38.460946"
-    },
-    {
-      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
-      "summary": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that wh...",
-      "fetched": "2026-12-18T04:02:38.460948"
-    },
-    {
-      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ...",
-      "fetched": "2026-12-19T03:58:03.115271"
-    },
-    {
       "title": "Joint Discrete Diffusion",
       "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
       "fetched": "2026-12-19T03:58:03.115280"
@@ -99,7 +84,22 @@
       "title": "Where to Place a Rank-One Update in a Frozen Looped Language Model",
       "summary": "Where should a trainable update act in a frozen language model that runs the same block twice? We fit separate rank-one maps between the two loops of Ouro-1.4B and just before readout. Each map has 4,...",
       "fetched": "2026-12-24T04:58:56.136583"
+    },
+    {
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In ...",
+      "fetched": "2026-12-25T04:46:14.386781"
+    },
+    {
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees ...",
+      "fetched": "2026-12-25T04:46:14.386787"
+    },
+    {
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, ...",
+      "fetched": "2026-12-25T04:46:14.386789"
     }
   ],
-  "last_sync": "2026-12-24T04:58:56.203607"
+  "last_sync": "2026-12-25T04:46:14.466290"
 }
