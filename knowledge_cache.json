@@ -3,21 +3,6 @@
     {
       "title": "Joint Discrete Diffusion",
       "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
-      "fetched": "2026-12-19T03:58:03.115280"
-    },
-    {
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho...",
-      "fetched": "2026-12-19T03:58:03.115281"
-    },
-    {
-      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ...",
-      "fetched": "2026-12-20T03:46:40.959320"
-    },
-    {
-      "title": "Joint Discrete Diffusion",
-      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
       "fetched": "2026-12-20T03:46:40.959332"
     },
     {
@@ -99,7 +84,22 @@
       "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
       "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, ...",
       "fetched": "2026-12-25T04:46:14.386789"
+    },
+    {
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con...",
+      "fetched": "2026-12-26T04:43:10.738619"
+    },
+    {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...",
+      "fetched": "2026-12-26T04:43:10.738629"
+    },
+    {
+      "title": "Strongly Language-Centric Causal World Models",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ...",
+      "fetched": "2026-12-26T04:43:10.738632"
     }
   ],
-  "last_sync": "2026-12-25T04:46:14.466290"
+  "last_sync": "2026-12-26T04:43:10.759796"
 }
