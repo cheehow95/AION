@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "Joint Discrete Diffusion",
-      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
-      "fetched": "2026-12-20T03:46:40.959332"
-    },
-    {
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho...",
-      "fetched": "2026-12-20T03:46:40.959334"
-    },
-    {
-      "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
-      "summary": "Allusion recognition, a task demanding contextual activation of cultural knowledge, serves as a critical test of LLMs' ability to deploy stored information in open-ended, figurative settings. We intro...",
-      "fetched": "2026-12-21T04:06:13.511599"
-    },
-    {
       "title": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
       "summary": "A product image often forms a shopper's first impression, and a defective one turns the shopper away, so e-commerce platforms check each image against fine-grained visual rules before displaying it. T...",
       "fetched": "2026-12-21T04:06:13.511611"
@@ -99,7 +84,22 @@
       "title": "Strongly Language-Centric Causal World Models",
       "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ...",
       "fetched": "2026-12-26T04:43:10.738632"
+    },
+    {
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con...",
+      "fetched": "2026-12-27T04:30:12.969427"
+    },
+    {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...",
+      "fetched": "2026-12-27T04:30:12.969436"
+    },
+    {
+      "title": "Strongly Language-Centric Causal World Models",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ...",
+      "fetched": "2026-12-27T04:30:12.969438"
     }
   ],
-  "last_sync": "2026-12-26T04:43:10.759796"
+  "last_sync": "2026-12-27T04:30:13.024386"
 }
