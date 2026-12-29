@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections",
-      "summary": "Learning traffic signal control from logged decisions often requires researchers to use the observations and rewards chosen during data collection. We introduce IZ-TSP100, an offline dataset that lets...",
-      "fetched": "2026-12-22T05:40:39.512024"
-    },
-    {
-      "title": "Embodied Hygiene Inspection: Zero-Shot Mobile Swabbing in Poultry Processing Facilities with Vision-Language Foundation Models",
-      "summary": "Environmental swabbing verifies sanitation in poultry processing plants, yet technicians still choose swab sites and collect samples by hand. We present a mobile swabbing robot that maps a pilot-scale...",
-      "fetched": "2026-12-22T05:40:39.512025"
-    },
-    {
-      "title": "Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises",
-      "summary": "KT develops Mi:dm K 3.0 Pro as a foundation model for solving complex problems and carrying out practical tasks in Korean. Building on Mi:dm K 2.5 Pro, released in March 2026, we revise the model arch...",
-      "fetched": "2026-12-23T04:53:55.858209"
-    },
-    {
       "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
       "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to small...",
       "fetched": "2026-12-23T04:53:55.858219"
@@ -99,7 +84,22 @@
       "title": "Strongly Language-Centric Causal World Models",
       "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ...",
       "fetched": "2026-12-28T04:55:13.757018"
+    },
+    {
+      "title": "Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers",
+      "summary": "Neural Combinatorial Optimization (NCO) for multi-task Vehicle Routing Problems (VRPs) often struggles to balance specialization and generalization, as multi-task learning may sacrifice specialized ca...",
+      "fetched": "2026-12-29T06:00:19.853207"
+    },
+    {
+      "title": "Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds",
+      "summary": "We study stochastic multi-armed and linear bandits with heavy-tailed rewards under quantum access. The learner chooses one action at a time and accesses a quantum procedure representing that action's ...",
+      "fetched": "2026-12-29T06:00:19.853222"
+    },
+    {
+      "title": "Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization",
+      "summary": "In combinatorial optimization (CO), constraints determine whether a solution is valid, while the objective evaluates quality among valid solutions. Recent work applies Group Relative Policy Optimizati...",
+      "fetched": "2026-12-29T06:00:19.853224"
     }
   ],
-  "last_sync": "2026-12-28T04:55:13.779244"
+  "last_sync": "2026-12-29T06:00:19.907649"
 }
