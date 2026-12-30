@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
-      "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to small...",
-      "fetched": "2026-12-23T04:53:55.858219"
-    },
-    {
-      "title": "Hybrid AI Platform for Automated Grading of Handwritten Mathematical Solutions",
-      "summary": "Automated grading of handwritten mathematical solutions remains a challenging task due to the complexity of recognizing and evaluating unstructured responses. This paper presents the development and v...",
-      "fetched": "2026-12-23T04:53:55.858221"
-    },
-    {
-      "title": "FPDou: Mastering DouDizhu with Fictitious Play",
-      "summary": "DouDizhu is a challenging three-player imperfect-information game involving competition and cooperation. While existing reinforcement learning (RL) methods have achieved strong performance, they typic...",
-      "fetched": "2026-12-24T04:58:56.136567"
-    },
-    {
       "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
       "summary": "Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the group...",
       "fetched": "2026-12-24T04:58:56.136581"
@@ -99,7 +84,22 @@
       "title": "Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization",
       "summary": "In combinatorial optimization (CO), constraints determine whether a solution is valid, while the objective evaluates quality among valid solutions. Recent work applies Group Relative Policy Optimizati...",
       "fetched": "2026-12-29T06:00:19.853224"
+    },
+    {
+      "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+      "summary": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongo...",
+      "fetched": "2026-12-30T05:03:58.261437"
+    },
+    {
+      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+      "summary": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awarenes...",
+      "fetched": "2026-12-30T05:03:58.261443"
+    },
+    {
+      "title": "Discovering Efficient Formulas from Code World Models",
+      "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (G...",
+      "fetched": "2026-12-30T05:03:58.261444"
     }
   ],
-  "last_sync": "2026-12-29T06:00:19.907649"
+  "last_sync": "2026-12-30T05:03:58.320537"
 }
