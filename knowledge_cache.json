@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
-      "summary": "Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the group...",
-      "fetched": "2026-12-24T04:58:56.136581"
-    },
-    {
-      "title": "Where to Place a Rank-One Update in a Frozen Looped Language Model",
-      "summary": "Where should a trainable update act in a frozen language model that runs the same block twice? We fit separate rank-one maps between the two loops of Ouro-1.4B and just before readout. Each map has 4,...",
-      "fetched": "2026-12-24T04:58:56.136583"
-    },
-    {
-      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
-      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In ...",
-      "fetched": "2026-12-25T04:46:14.386781"
-    },
-    {
       "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
       "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees ...",
       "fetched": "2026-12-25T04:46:14.386787"
@@ -99,7 +84,22 @@
       "title": "Discovering Efficient Formulas from Code World Models",
       "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (G...",
       "fetched": "2026-12-30T05:03:58.261444"
+    },
+    {
+      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "summary": "A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses...",
+      "fetched": "2027-01-01T05:31:49.241025"
+    },
+    {
+      "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
+      "summary": "How far can early measurements predict reasoning accuracy? We evaluate 48,000 native thinking outputs from two Qwen checkpoints on MATH and GSM8K, with 500 questions per task and 3 seeds. With four sh...",
+      "fetched": "2027-01-01T05:31:49.241033"
+    },
+    {
+      "title": "When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use",
+      "summary": "An agent can make access to sensitive records necessary by taking an authorized action in the wrong order. Penalizing the eventual read can then discourage the very action needed to finish the task. W...",
+      "fetched": "2027-01-01T05:31:49.241035"
     }
   ],
-  "last_sync": "2026-12-31T05:08:04.367064"
+  "last_sync": "2027-01-01T05:31:49.259483"
 }

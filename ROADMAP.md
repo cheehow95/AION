@@ -1,17 +1,17 @@
 # AION Development Roadmap
 
-Generated: 2026-12-31 05:07
+Generated: 2027-01-01 05:31
 
 ## 🔴 High Priority
 - [ ] Add Language Server Protocol (LSP) for IDE integration
 - [ ] Implement async streaming for LLM responses
 
 ## 🟡 Medium Priority
-- [ ] Add tests for src/pulse/triggers.py
-- [ ] Add tests for src/pulse/scheduler.py
-- [ ] Add tests for src/supabase/storage.py
-- [ ] Add tests for src/supabase/database.py
-- [ ] Add tests for src/supabase/auth.py
+- [ ] Add tests for src/context/context_chunking.py
+- [ ] Add tests for src/context/hyper_context.py
+- [ ] Add tests for src/context/context_manager.py
+- [ ] Add tests for src/context/context_compression.py
+- [ ] Add tests for src/world_model/causal_engine.py
 - [ ] Add agent-to-agent message passing protocol
 - [ ] Implement persistent vector store with ChromaDB
 - [ ] Cache parsed ASTs for faster repeated execution
@@ -22,7 +22,7 @@ Generated: 2026-12-31 05:07
 
 ## 📊 Current Stats
 - Total Files: 267
-- Total Lines: 87347
+- Total Lines: 87351
 - Python Files: 238
 - AION Examples: 17
 - Test Files: 23
