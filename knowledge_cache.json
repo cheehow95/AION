@@ -1,21 +1,6 @@
 {
   "discoveries": [
     {
-      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees ...",
-      "fetched": "2026-12-25T04:46:14.386787"
-    },
-    {
-      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, ...",
-      "fetched": "2026-12-25T04:46:14.386789"
-    },
-    {
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con...",
-      "fetched": "2026-12-26T04:43:10.738619"
-    },
-    {
       "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
       "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...",
       "fetched": "2026-12-26T04:43:10.738629"
@@ -99,7 +84,22 @@
       "title": "When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use",
       "summary": "An agent can make access to sensitive records necessary by taking an authorized action in the wrong order. Penalizing the eventual read can then discourage the very action needed to finish the task. W...",
       "fetched": "2027-01-01T05:31:49.241035"
+    },
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet...",
+      "fetched": "2027-01-02T04:57:24.978028"
+    },
+    {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one subs...",
+      "fetched": "2027-01-02T04:57:24.978039"
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end ...",
+      "fetched": "2027-01-02T04:57:24.978041"
     }
   ],
-  "last_sync": "2027-01-01T05:31:49.259483"
+  "last_sync": "2027-01-02T04:57:24.996472"
 }
